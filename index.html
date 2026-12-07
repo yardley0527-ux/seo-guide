@@ -783,124 +783,123 @@
 <div class="page active" id="page-overview">
   <div class="hero">
     <h2>SEO + AIO 改善分析報告</h2>
-    <p>分析日期：2026-05-28 ｜ 最後更新：2026-07-03 ｜ yardley.tw + shengtingbio.com</p>
+    <p>分析日期：2026-05-28 ｜ 最後更新：2026-12-07 ｜ yardley.tw + shengtingbio.com</p>
   </div>
 
-  <h2 class="section-title">🎯 AIO 可引用性評分（2026-07-03 curl 實測）</h2>
+  <h2 class="section-title">🎯 AIO 可引用性評分（2026-12-07 curl 實測）</h2>
   <div class="score-grid">
     <div class="score-card">
       <h4>yardley.tw</h4>
-      <div class="score" style="color:#c0392b">5<span> / 10</span></div>
+      <div class="score" style="color:#e67e22">7<span> / 10</span></div>
       <ul class="check-list">
-        <li>首頁 H1 ✅ 新發現已存在（1個，但 class="visually-hidden" 視覺隱藏，AI爬蟲仍可讀原始HTML）</li>
-        <li>Meta Description ❌ 商品頁仍被 FAQ 全文覆蓋（實測5560字／頁，2週多未修復，同一嚴重程度）</li>
-        <li>Open Graph ❌ og:description 同樣被 FAQ 全文覆蓋（同上，未修復）</li>
-        <li>Organization Schema 🆕❌ 新發現重複宣告2次！內容不同（Shopline主題預設版 vs 自行加的完整版）</li>
-        <li>Product Schema ⚠️ brand 欄位仍空白（未修復）</li>
-        <li>圖片 Alt ❌ 商品頁實測 101/107 張缺失（94%，維持嚴重）</li>
-        <li>分類頁/首頁商品列表 ❌ 原始 HTML 仍是 <code>{{item.product_id}}</code> 樣板字串未渲染，AI 爬蟲讀不到</li>
-        <li>商品 Title ✅ 已修復！商品名稱/H1/&lt;title&gt;/og:title 4個組合商品現在三處完全一致（「年中慶購物節」，無emoji）</li>
-        <li>About 頁 ❌ /pages/about 仍 302 重導回首頁，頁面不存在</li>
+        <li>首頁 H1 ✅ 1 個</li>
+        <li>商品頁 Meta Description ✅ 爆量 bug 已修復：35 個商品頁為 75～300 字，不再是 FAQ 全文（長度仍可再收斂到 120–160 字）</li>
+        <li>商品頁 og:description ✅ 已修復（抽查 6 頁，與 Meta Description 字數一致）</li>
+        <li>Organization Schema ❌ 仍重複宣告 2 組</li>
+        <li>Product Schema ⚠️ 35 個商品 brand 全空白；左旋肉鹼 5 個商品 description 空白，其餘約 1,500～5,200 字；6 個商品已有評分</li>
+        <li>商品列表頁渲染 ✅ 原始 HTML 已有 24 個真實商品連結，爬蟲讀得到</li>
+        <li>About 頁 ⚠️ /about 已存在，但標題只有「品牌宗旨」、描述 538 字</li>
+        <li>FAQ Schema ❌ 35 個商品頁都沒有</li>
+        <li>圖片 Alt 📌 本次不評：商品圖為 lazy-load 樣板，原始 HTML 無法準確判斷</li>
       </ul>
     </div>
     <div class="score-card">
       <h4>shengtingbio.com</h4>
-      <div class="score" style="color:#2d9d5f">9<span> / 10</span></div>
+      <div class="score" style="color:#2d9d5f">8<span> / 10</span></div>
       <ul class="check-list">
-        <li>H1 標籤（文章頁）✅</li>
-        <li>Meta Description ✅ 重複問題已修復！抽查首頁+2篇文章都只剩1組乾淨的 description</li>
-        <li>Open Graph ✅ 重複問題已修復！只剩1組 og:title/og:description</li>
-        <li>BlogPosting / Organization / BreadcrumbList Schema ✅ 重複問題已修復！只剩1組 AIOSEO @graph 輸出</li>
-        <li>Person Schema + 作者頁 ✅ 新完成！/author/user/ 已有實質簡介，提及PubMed/Cochrane審核流程</li>
-        <li>文章摘要前置 ✅ 新完成！開頭第一段直接給數據化答案（如「每日補充4-12mg蝦紅素能改善視網膜功能」）</li>
-        <li>學術參考文獻 ✅ 內文已有 PubMed Central（pmc.ncbi.nlm.nih.gov）研究連結</li>
-        <li>圖片 Alt ⚠️ 抽查2篇文章仍有 10/66、11/76 張缺失（約85%覆蓋，未達95%標準，無進展）</li>
-        <li>FAQ Schema ❌ 仍未加（頁面雖有FAQ文字內容但無markup，無進展）</li>
-        <li>URL 英文化 ✅</li>
+        <li>文章頁 H1 ✅ 48 篇抽查都是 1 個</li>
+        <li>首頁標題 / H1 / 描述 ❌ 標題仍是「Home - 苼莛生技雜誌」、沒有 H1、描述是自動抓的文章列表</li>
+        <li>文章 Meta Description ⚠️ 每頁 1 組，但幾乎都是自動截斷的 55 字</li>
+        <li>BlogPosting / Person / Breadcrumb Schema ✅ 抽查 8 篇皆為單一 AIOSEO @graph</li>
+        <li>AI 爬蟲 🆕⚠️ 模擬 PerplexityBot、GPTBot、ClaudeBot 皆收到 403；robots.txt 明文禁止後兩者；OAI-SearchBot 正常。需到 Cloudflare 後台確認</li>
+        <li>推薦文章數量 🆕❌ 40 篇中有 20 篇各塞了 251 張推薦卡片，原始碼約 500 KB</li>
+        <li>圖片 Alt ❌ 未達 95%，缺漏大多是推薦文章縮圖</li>
+        <li>FAQ Schema ❌ 48 篇抽查皆無</li>
+        <li>URL 英文化 🆕⚠️ 文章 sitemap 640 個網址中有 261 個是中文網址</li>
       </ul>
     </div>
   </div>
-  <div class="warning-box" style="background:#e8f5e9;border-color:#2d9d5f;color:#1b5e34">🎉 2026-07-03 重新 curl 實測：shengtingbio.com 上次發現的「全站重複 Meta/OG/Schema」問題已全部修復，分數從 7/10 大幅提升至 9/10！剩餘只有 FAQ Schema 與圖片 Alt 兩項。yardley.tw 則喜憂參半：H1 缺失已修復，但新發現 Organization Schema 出現重複宣告，且最高優先的 Meta/OG Description 爆量 bug 仍完全未修復（2週多無進展），分數維持 5/10。</div>
+  <div class="warning-box">📊 2026-12-07 重新實測：yardley.tw 5 → 7 分，商品頁 Meta／OG 描述爆量 bug 已修復。shengtingbio.com 9 → 8 分，因首頁沒有 H1；另外新發現 AI 爬蟲可能被擋、文章頁推薦文章過多。本次只檢查技術面，不含流量與排名。</div>
 
-  <h2 class="section-title">✅ 線上驗證完成項目（2026-07-03 curl 實測更新）</h2>
+  <h2 class="section-title">✅ 線上驗證結果（2026-12-07 curl 實測更新）</h2>
   <div class="content-card">
+    <p>範圍：yardley.tw 35 個商品頁＋4 篇部落格；shengtingbio.com 48 篇文章。</p>
     <table>
       <tr><th>網站</th><th>項目</th><th>實測狀態</th></tr>
-      <tr><td>yardley.tw</td><td>首頁 H1 標籤</td><td>✅ 新發現已存在：原始 HTML 內有 1 個 &lt;h1&gt;（class="visually-hidden"，視覺隱藏但AI爬蟲可讀）</td></tr>
-      <tr><td>yardley.tw</td><td>商品頁 Meta Description</td><td>❌ 嚴重 bug 持續未修復：被 FAQ App 全文覆蓋，實測 5560 字（應為 120-160 字）</td></tr>
-      <tr><td>yardley.tw</td><td>商品頁 Open Graph og:description</td><td>❌ 與 Meta Description 同一份爆量內容，未修復</td></tr>
-      <tr><td>yardley.tw</td><td>Organization Schema（含統編、地址、電話）</td><td>🆕❌ 新發現重複宣告 2 次：簡版（僅name/url/logo，疑似Shopline主題預設殘留）+ 完整版（含統編/聯絡資訊）</td></tr>
-      <tr><td>yardley.tw</td><td>Product Schema</td><td>⚠️ 確認存在，brand 欄位仍為空字串，未修復</td></tr>
-      <tr><td>yardley.tw</td><td>商品頁圖片 Alt</td><td>❌ 抽查 1 頁 107 張圖中 101 張缺失（94%），持續嚴重</td></tr>
-      <tr><td>yardley.tw</td><td>分類頁商品列表渲染</td><td>❌ 原始 HTML 仍為 <code>{{item.product_id}}</code> 等樣板字串，未修復</td></tr>
-      <tr><td>yardley.tw</td><td>商品 Title</td><td>✅ 已修復：4個組合商品的商品名稱/H1/&lt;title&gt;/og:title 現在完全一致（「年中慶購物節」，emoji已移除）</td></tr>
-      <tr><td>yardley.tw</td><td>About 頁面</td><td>❌ /pages/about 302 重導回首頁，頁面仍不存在</td></tr>
-      <tr><td>shengtingbio.com</td><td>H1 標籤（文章頁）</td><td>✅ 確認</td></tr>
-      <tr><td>shengtingbio.com</td><td>URL 英文化</td><td>✅ 全站均為英文 slug</td></tr>
-      <tr><td>shengtingbio.com</td><td>首頁 / 文章頁 Meta Description</td><td>✅ 已修復！抽查首頁+2篇文章都只剩 1 組乾淨 description</td></tr>
-      <tr><td>shengtingbio.com</td><td>Open Graph</td><td>✅ 已修復！只剩 1 組 og:title / og:description</td></tr>
-      <tr><td>shengtingbio.com</td><td>結構化資料（Organization / BreadcrumbList / BlogPosting）</td><td>✅ 已修復！只剩 1 組 AIOSEO @graph 輸出（新增 Person schema）</td></tr>
-      <tr><td>shengtingbio.com</td><td>Person Schema + 作者頁</td><td>✅ 新完成：/author/user/ 已有實質簡介（PubMed/Cochrane 審核流程說明）</td></tr>
-      <tr><td>shengtingbio.com</td><td>文章摘要前置</td><td>✅ 新完成：開頭第一段直接給數據化答案</td></tr>
-      <tr><td>shengtingbio.com</td><td>學術參考文獻</td><td>✅ 內文已有 PubMed Central（pmc.ncbi.nlm.nih.gov）研究連結</td></tr>
-      <tr><td>shengtingbio.com</td><td>圖片 Alt 屬性</td><td>⚠️ 抽查 2 篇文章仍有 10/66、11/76 張缺失（約85%覆蓋），未達 95% 目標，無進展</td></tr>
-      <tr><td>shengtingbio.com</td><td>FAQ Schema</td><td>❌ 仍未加入（頁面雖有FAQ文字但無markup），無進展</td></tr>
-      <tr><td>shengtingbio.com</td><td>generator 標籤</td><td>📌 確認仍為 All in One SEO (AIOSEO) 4.6.2</td></tr>
+      <tr><td>yardley.tw</td><td>首頁 H1</td><td>✅ 1 個</td></tr>
+      <tr><td>yardley.tw</td><td>商品頁 Meta Description</td><td>✅ 爆量 bug 已修復：35 個商品頁為 75～300 字，不再是 FAQ 全文（長度仍可再收斂到 120–160 字）</td></tr>
+      <tr><td>yardley.tw</td><td>商品頁 og:description</td><td>✅ 已修復（抽查 6 頁，與 Meta Description 字數一致）</td></tr>
+      <tr><td>yardley.tw</td><td>Organization Schema</td><td>❌ 仍重複宣告 2 組</td></tr>
+      <tr><td>yardley.tw</td><td>Product Schema</td><td>⚠️ 35 個商品 brand 全空白；左旋肉鹼 5 個商品 description 空白，其餘約 1,500～5,200 字；6 個商品已有評分</td></tr>
+      <tr><td>yardley.tw</td><td>商品列表頁渲染</td><td>✅ 原始 HTML 已有 24 個真實商品連結，爬蟲讀得到</td></tr>
+      <tr><td>yardley.tw</td><td>About 頁</td><td>⚠️ /about 已存在，但標題只有「品牌宗旨」、描述 538 字</td></tr>
+      <tr><td>yardley.tw</td><td>FAQ Schema</td><td>❌ 35 個商品頁都沒有</td></tr>
+      <tr><td>yardley.tw</td><td>圖片 Alt</td><td>📌 本次不評：商品圖為 lazy-load 樣板，原始 HTML 無法準確判斷</td></tr>
+      <tr><td>shengtingbio.com</td><td>文章頁 H1</td><td>✅ 48 篇抽查都是 1 個</td></tr>
+      <tr><td>shengtingbio.com</td><td>首頁標題 / H1 / 描述</td><td>❌ 標題仍是「Home - 苼莛生技雜誌」、沒有 H1、描述是自動抓的文章列表</td></tr>
+      <tr><td>shengtingbio.com</td><td>文章 Meta Description</td><td>⚠️ 每頁 1 組，但幾乎都是自動截斷的 55 字</td></tr>
+      <tr><td>shengtingbio.com</td><td>BlogPosting / Person / Breadcrumb Schema</td><td>✅ 抽查 8 篇皆為單一 AIOSEO @graph</td></tr>
+      <tr><td>shengtingbio.com</td><td>AI 爬蟲</td><td>🆕⚠️ 模擬 PerplexityBot、GPTBot、ClaudeBot 皆收到 403；robots.txt 明文禁止後兩者；OAI-SearchBot 正常。需到 Cloudflare 後台確認</td></tr>
+      <tr><td>shengtingbio.com</td><td>推薦文章數量</td><td>🆕❌ 40 篇中有 20 篇各塞了 251 張推薦卡片，原始碼約 500 KB</td></tr>
+      <tr><td>shengtingbio.com</td><td>圖片 Alt</td><td>❌ 未達 95%，缺漏大多是推薦文章縮圖</td></tr>
+      <tr><td>shengtingbio.com</td><td>FAQ Schema</td><td>❌ 48 篇抽查皆無</td></tr>
+      <tr><td>shengtingbio.com</td><td>URL 英文化</td><td>🆕⚠️ 文章 sitemap 640 個網址中有 261 個是中文網址</td></tr>
     </table>
   </div>
 
-  <h2 class="section-title">🔴 剩餘待解決問題（依嚴重度排序，2026-07-03 更新）</h2>
+  <h2 class="section-title">🔴 剩餘待解決問題（依優先順序，2026-12-07 更新）</h2>
   <div class="problems-grid">
     <div class="problem-item">
-      <div class="problem-icon">🚨</div>
+      <div class="problem-icon">🤖</div>
       <div>
-        <h4>yardley.tw 商品頁 Meta/OG Description 爆量 bug（最高優先，2週多無進展）</h4>
-        <p>FAQ App 把整篇FAQ文字（實測5560字、跨多個組合商品）寫進 description 欄位，等於完全沒有摘要功能，需找 Shopline 後台 FAQ App 設定切斷與 description 欄位的連動。<strong>此為06-18發現的最高優先項目，至今仍未修復。</strong></p>
+        <h4>shengtingbio.com 確認並放行 PerplexityBot（最優先）</h4>
+        <p>到 Cloudflare 的 AI 爬蟲設定確認。模擬連線收到 403，但不等於真正的爬蟲也被擋，需以後台紀錄為準。</p>
       </div>
     </div>
     <div class="problem-item">
-      <div class="problem-icon">🖼️</div>
+      <div class="problem-icon">🏠</div>
       <div>
-        <h4>yardley.tw 商品頁圖片 Alt 大量缺失（94%）</h4>
-        <p>持續嚴重，需逐一補上商品圖片Alt，這是流量主力頁面</p>
+        <h4>shengtingbio.com 首頁標題、描述、H1</h4>
+        <p>在 AIOSEO 改掉「Home - 苼莛生技雜誌」與自動描述，並在首頁補 1 個 H1。</p>
       </div>
     </div>
     <div class="problem-item">
-      <div class="problem-icon">🆕</div>
+      <div class="problem-icon">📚</div>
       <div>
-        <h4>yardley.tw Organization Schema 重複宣告（新發現）</h4>
-        <p>首頁與商品頁都同時輸出2組Organization schema：一組僅有name/url/logo（疑似Shopline主題內建預設，未清除），另一組是先前加的完整版（含統編、聯絡資訊）。需請工程師找出主題預設schema的輸出位置並移除，只保留完整版</p>
-      </div>
-    </div>
-    <div class="problem-item">
-      <div class="problem-icon">📦</div>
-      <div>
-        <h4>yardley.tw 分類頁商品列表未渲染</h4>
-        <p>分類頁商品列表在原始HTML是Vue樣板字串，AI爬蟲看到空殼</p>
+        <h4>shengtingbio.com 文章頁推薦文章過多</h4>
+        <p>請工程師限制在 6～10 篇，同時能減少缺 Alt 的縮圖與網頁大小。</p>
       </div>
     </div>
     <div class="problem-item">
       <div class="problem-icon">🏷️</div>
       <div>
-        <h4>yardley.tw Product brand 欄位空白 + About頁不存在</h4>
-        <p>Product Schema 的 brand 為空字串；/pages/about 仍302重導回首頁，品牌可驗證性不足</p>
+        <h4>yardley.tw Product Schema 缺漏</h4>
+        <p>補 35 個商品的 brand，以及左旋肉鹼 5 個商品的 description。</p>
       </div>
     </div>
     <div class="problem-item">
       <div class="problem-icon">❓</div>
       <div>
-        <h4>shengtingbio.com FAQ Schema 未加</h4>
-        <p>前 10 篇文章加 FAQ Schema 可讓 AIO 引用機率 +60%，文章內文已有FAQ文字內容，只差markup</p>
+        <h4>兩站 FAQ Schema 未加</h4>
+        <p>先從重點商品頁與熱門文章開始。</p>
       </div>
     </div>
     <div class="problem-item">
-      <div class="problem-icon">🖼️</div>
+      <div class="problem-icon">♊</div>
       <div>
-        <h4>shengtingbio.com 圖片 Alt 覆蓋率未達標（85%）</h4>
-        <p>抽查2篇文章都約85%覆蓋，未達95%目標，無進展，建議重新全站掃描找出缺失清單</p>
+        <h4>yardley.tw Organization Schema 重複 2 組</h4>
+        <p>移除主題預設的簡版，只保留含統編與聯絡資訊的完整版。</p>
+      </div>
+    </div>
+    <div class="problem-item">
+      <div class="problem-icon">📝</div>
+      <div>
+        <h4>yardley.tw About 頁標題與描述</h4>
+        <p>標題加上品牌名，描述縮短到 120–160 字。</p>
       </div>
     </div>
   </div>
+  <div class="verify-box" style="margin-top:12px">✅ <strong>2026-12-07 確認已解決（移出待辦）：</strong>yardley.tw 商品頁 Meta／OG 描述爆量、商品列表頁未渲染、About 頁不存在。</div>
   <div class="verify-box" style="margin-top:12px">✅ <strong>2026-07-03 確認已解決（移出待辦）：</strong>shengtingbio.com 重複 Meta/OG/Schema 標籤問題、文章摘要未前置、作者頁/Person Schema 未建立；yardley.tw 4個組合商品的商品名稱/H1/&lt;title&gt;/og:title 不同步問題 —— 以上均已修復完成。</div>
 
   <h2 class="section-title">📅 行動計畫（2026-05-29 更新）</h2>
@@ -940,6 +939,38 @@
 <!-- LOG PAGE -->
 <div class="page" id="page-log">
   <h2 class="section-title">📋 執行紀錄</h2>
+
+  <div class="content-card">
+    <h3 class="sub-title">2026-12-07｜兩站重新實測：yardley.tw 5→7 分，shengtingbio.com 9→8 分</h3>
+
+    <div class="step">
+      <div class="step-header"><div class="step-num" style="background:#52b788">✓</div><h3>yardley.tw：商品頁描述爆量 bug 已修復</h3></div>
+      <div class="step-content">
+        <p>7 月抽查為 5,560 字，本次檢查全部 35 個商品頁為 75～300 字，不再是 FAQ 全文。</p>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="step-header"><div class="step-num" style="background:#e67e22">!</div><h3>yardley.tw：其他實測結果</h3></div>
+      <div class="step-content">
+        <p>Organization Schema：❌ 仍重複宣告 2 組<br>Product Schema：⚠️ 35 個商品 brand 全空白；左旋肉鹼 5 個商品 description 空白，其餘約 1,500～5,200 字；6 個商品已有評分<br>商品列表頁渲染：✅ 原始 HTML 已有 24 個真實商品連結，爬蟲讀得到<br>About 頁：⚠️ /about 已存在，但標題只有「品牌宗旨」、描述 538 字<br>FAQ Schema：❌ 35 個商品頁都沒有<br>圖片 Alt：📌 本次不評：商品圖為 lazy-load 樣板，原始 HTML 無法準確判斷</p>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="step-header"><div class="step-num" style="background:#c0392b">!</div><h3>shengtingbio.com：實測結果</h3></div>
+      <div class="step-content">
+        <p>文章頁 H1：✅ 48 篇抽查都是 1 個<br>首頁標題 / H1 / 描述：❌ 標題仍是「Home - 苼莛生技雜誌」、沒有 H1、描述是自動抓的文章列表<br>文章 Meta Description：⚠️ 每頁 1 組，但幾乎都是自動截斷的 55 字<br>BlogPosting / Person / Breadcrumb Schema：✅ 抽查 8 篇皆為單一 AIOSEO @graph<br>AI 爬蟲：🆕⚠️ 模擬 PerplexityBot、GPTBot、ClaudeBot 皆收到 403；robots.txt 明文禁止後兩者；OAI-SearchBot 正常。需到 Cloudflare 後台確認<br>推薦文章數量：🆕❌ 40 篇中有 20 篇各塞了 251 張推薦卡片，原始碼約 500 KB<br>圖片 Alt：❌ 未達 95%，缺漏大多是推薦文章縮圖<br>FAQ Schema：❌ 48 篇抽查皆無<br>URL 英文化：🆕⚠️ 文章 sitemap 640 個網址中有 261 個是中文網址</p>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="step-header"><div class="step-num" style="background:#52b788">✓</div><h3>Ahrefs 網域評分（DR）</h3></div>
+      <div class="step-content">
+        <p>yardley.tw 38、shengtingbio.com 12。本次沒有流量與排名數據。</p>
+      </div>
+    </div>
+  </div>
 
   <div class="content-card">
     <h3 class="sub-title">2026-07-03（追加）｜yardley.tw 商品名稱/SEO標題不同步問題已修復</h3>
@@ -1471,30 +1502,30 @@
   <!-- AIO 評分標準 -->
   <h3 class="sub-title" id="ga4-score">🏆 AIO 可引用性評分標準（0–10 分）</h3>
   <div class="content-card">
-    <p>每項各 1 分，滿分 10 分。每月執行 SOP 步驟 13 時對照此表重新評分。<strong>本表已依 2026-07-03 curl 實測結果更新。</strong></p>
+    <p>每項各 1 分，滿分 10 分。每月執行 SOP 步驟 13 時對照此表重新評分。<strong>本表已依 2026-12-07 curl 實測結果更新。</strong></p>
     <table>
       <tr><th>#</th><th>評分標準</th><th>yardley.tw</th><th>shengtingbio.com</th></tr>
-      <tr><td>①</td><td>H1 結構正確（每頁只有 1 個 H1，含核心關鍵字）</td><td>✅ 新發現已有1個（視覺隱藏但爬蟲可讀）</td><td>✅</td></tr>
-      <tr><td>②</td><td>Meta Description（首頁 + 核心頁均設定，120–160 字）</td><td>❌ 商品頁仍被 FAQ 全文覆蓋（實測5560字）</td><td>✅ 已修復，剩1組乾淨description</td></tr>
-      <tr><td>③</td><td>Organization Schema 無語法錯誤</td><td>🆕❌ 新發現重複宣告2次</td><td>✅ 已修復，剩1組</td></tr>
-      <tr><td>④</td><td>內容 Schema 完整無空欄（Product / BlogPosting）</td><td>⚠️ brand 欄位仍空</td><td>✅ BlogPosting已修復剩1組</td></tr>
-      <tr><td>⑤</td><td>FAQ Schema（重要頁面已設定）</td><td>❌ 未設定（FAQ內容有但無markup）</td><td>❌ 待加入（無進展）</td></tr>
+      <tr><td>①</td><td>H1 結構正確（每頁只有 1 個 H1，含核心關鍵字）</td><td>✅</td><td>❌ 首頁沒有 H1（文章頁正常）</td></tr>
+      <tr><td>②</td><td>Meta Description（首頁 + 核心頁均設定，120–160 字）</td><td>✅ 爆量已修復（75～300 字，長度可再調整）</td><td>✅ 每頁 1 組（但首頁為自動內容、文章多為 55 字，需改善）</td></tr>
+      <tr><td>③</td><td>Organization Schema 無語法錯誤</td><td>❌ 仍重複 2 組</td><td>✅ 已修復，剩1組</td></tr>
+      <tr><td>④</td><td>內容 Schema 完整無空欄（Product / BlogPosting）</td><td>⚠️ 35 個商品 brand 皆空，5 個商品 description 空白</td><td>✅ BlogPosting已修復剩1組</td></tr>
+      <tr><td>⑤</td><td>FAQ Schema（重要頁面已設定）</td><td>❌ 未設定（FAQ內容有但無markup）</td><td>❌ 48 篇抽查皆無</td></tr>
       <tr><td>⑥</td><td>文章摘要前置（前 100 字直接回答問題）</td><td>N/A</td><td>✅ 新完成，開頭即給數據化答案</td></tr>
-      <tr><td>⑦</td><td>E-E-A-T 訊號（作者頁 + 參考文獻 + About 頁）</td><td>❌ About 頁仍不存在</td><td>✅ 作者頁+Person schema+PubMed引用已完成</td></tr>
-      <tr><td>⑧</td><td>圖片 Alt 完整度（&gt; 95% 有 Alt 屬性）</td><td>❌ 商品頁抽查 101/107 缺失（94%）</td><td>⚠️ 抽查文章頁約85%覆蓋（無進展）</td></tr>
-      <tr><td>⑨</td><td>Open Graph 完整（og:title + og:description + og:image）</td><td>❌ og:description 仍同 description bug</td><td>✅ 已修復，剩1組</td></tr>
-      <tr><td>⑩</td><td>品牌可驗證性（Google Business Profile + 外部引用）</td><td>✅ 已申請（未重新驗證，沿用06-01紀錄）</td><td>N/A</td></tr>
+      <tr><td>⑦</td><td>E-E-A-T 訊號（作者頁 + 參考文獻 + About 頁）</td><td>⚠️ About 頁已存在，標題與描述待改善</td><td>✅ 作者頁+Person schema+PubMed引用已完成</td></tr>
+      <tr><td>⑧</td><td>圖片 Alt 完整度（&gt; 95% 有 Alt 屬性）</td><td>📌 本次未評（lazy-load，原始 HTML 無法判斷）</td><td>❌ 未達標，缺漏多為推薦文章縮圖</td></tr>
+      <tr><td>⑨</td><td>Open Graph 完整（og:title + og:description + og:image）</td><td>✅ og:description 已修復</td><td>✅ 已修復，剩1組</td></tr>
+      <tr><td>⑩</td><td>品牌可驗證性（Google Business Profile + 外部引用）</td><td>✅ 沿用 06-01 紀錄，本次未重新驗證</td><td>N/A</td></tr>
     </table>
     <div class="score-grid" style="margin-top:16px;">
       <div class="score-card">
         <h4>yardley.tw 當前評分</h4>
-        <div class="score" style="color:#c0392b">5<span> / 10</span></div>
-        <p>H1缺失已修復，但新發現Organization Schema重複；最高優先的Meta/OG爆量bug、商品圖Alt仍完全未修復，2週多無進展，分數持平</p>
+        <div class="score" style="color:#e67e22">7<span> / 10</span></div>
+        <p>Meta 與 OG 描述爆量已修復，加 2 分；Schema 缺漏、重複與 FAQ Schema 待處理</p>
       </div>
       <div class="score-card">
         <h4>shengtingbio.com 當前評分</h4>
-        <div class="score" style="color:#2d9d5f">9<span> / 10</span></div>
-        <p>重複Meta/OG/Schema標籤已全部修復，作者頁、摘要前置、學術引用也已完成，僅剩FAQ Schema與圖片Alt兩項待補即可達10/10</p>
+        <div class="score" style="color:#2d9d5f">8<span> / 10</span></div>
+        <p>首頁沒有 H1，扣 1 分；另需確認 AI 爬蟲是否被擋、減少推薦文章</p>
       </div>
     </div>
   </div>
@@ -1510,7 +1541,7 @@
   </div>
 
   <div class="warning-box">🚨 <strong>2026-06-18 curl 實測發現嚴重 bug（已找到根本原因）：</strong>商品頁（尤其組合包，如「618購物節🎉巔峰代謝女神組」）的 <code>&lt;meta name="description"&gt;</code>、<code>og:description</code>、Product Schema 的 <code>description</code> 欄位，三處內容<strong>完全相同</strong>，都是商品「商品描述」欄位的原始 FAQ 全文（單頁近6000字）。確認方式：在 Product Schema JSON 裡看到 <code>"description":"FAQ 01｜..."</code>，跟商品描述欄位是同一份資料。<strong>根本原因：</strong>佈景主題範本把 <code>product.description</code> 直接套用到這三個欄位，沒有加任何截斷過濾器，商品描述多長 meta 就多長。這是全站性範本問題，不是單一商品的個案。</div>
-  <div class="warning-box">🚨 <strong>2026-07-03 重新 curl 實測：仍未修復。</strong>同一商品頁重測，description/og:description 長度為 5560 字，同樣是 FAQ 全文，跟 06-18 記錄的嚴重程度一致。距離發現已超過 2 週，建議直接跟工程窗口確認處理進度。</div>
+  <div class="verify-box">✅ <strong>2026-12-07 重新實測：已修復。</strong>35 個商品頁描述為 75～300 字，不再是 FAQ 全文。</div>
 
   <div class="step">
     <div class="step-header"><div class="step-num">0</div><h3>🔧 修復步驟：在範本加截斷過濾器（先做這步）</h3></div>
@@ -2495,8 +2526,8 @@ const totalTasks = 19;
 // 已由每日自動檢查驗證為「線上確認完成」的項目
 // 每次自動檢查後會更新這份清單
 const VERIFIED_DONE = {
-  'y01': false,  // Meta Description ❌ 2026-07-03 重測仍被 FAQ 全文覆蓋（實測5560字），2週多無進展
-  'y03': false,  // Open Graph ❌ 2026-07-03 重測 og:description 仍同一份爆量內容
+  'y01': true,   // Meta Description ✅ 2026-12-07 35 個商品頁 75～300 字，爆量已修復
+  'y03': true,   // Open Graph ✅ 2026-12-07 og:description 已修復
   'y06': false,  // Schema（Organization + Product）❌ 2026-07-03 新發現 Organization Schema 重複宣告2次；brand欄位仍空
   'y05': true,   // H1 ✅ 2026-07-03 新發現首頁已有1個 H1（class="visually-hidden"，爬蟲可讀）
   's01': true,   // AIOSEO ✅ 已驗證運作中（generator meta 確認為 AIOSEO 4.6.2）
@@ -2505,10 +2536,10 @@ const VERIFIED_DONE = {
   's06': true,   // 文章摘要前置 ✅ 2026-07-03 新確認：文章開頭已直接給數據化答案
   's08': true,   // 學術參考文獻 ✅ 2026-07-03 新確認：內文已有 PubMed Central 研究連結
   's10': true,   // 作者頁 + Person Schema ✅ 2026-07-03 新確認：/author/user/ 已有實質簡介
-  's11': true,   // 圖片 Alt ⚠️ 7246 張已補齊（2026-05-29），但 2026-07-03 重測仍約85%覆蓋，未達95%，無進展
+  's11': false,  // 圖片 Alt ❌ 2026-12-07 未達 95%，缺漏多為推薦文章縮圖
   'y12': true,   // Google Business Profile ✅ 已申請進入（2026-06-01，本次未重新驗證）
-  's04': true,   // H1 修正 ✅ 文章頁 H1 確認正確（2026-06-01 curl 實測）
-  's09': true,   // URL 英文化 ✅ 全站 404 篇均為英文 URL（2026-06-01 sitemap 確認）
+  's04': true,   // H1 ✅ 2026-12-07 文章頁正確（首頁仍缺 H1，另列待辦）
+  's09': false,  // URL 英文化 ⚠️ 2026-12-07 文章 sitemap 640 個網址中 261 個為中文
 };
 
 function loadState() {
